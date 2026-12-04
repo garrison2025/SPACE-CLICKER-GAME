@@ -4,6 +4,8 @@ export const DEFAULT_SOCIAL_IMAGE = 'https://images.unsplash.com/photo-145118758
 export const SPACEBAR_CLICKER_2_OFFLINE_DESCRIPTION = 'After at least 60 seconds away with automatic production, reopening the game can credit up to 12 hours at the saved base automatic rate. Overdrive is only counted for the time it was active if you switch tabs while the game stays open.';
 
 export const CORE_ROUTE_META = [
+  { route: '/space-clicker-games', view: 'space-clicker-games', title: 'Space Clicker Games Collection — Play More Games', description: 'Explore a curated collection of playable space games, including an open-source solar-system clicker and our mining and colony simulations.', h1: 'Space Clicker Games Collection', primaryIntent: 'space clicker games collection' },
+  { route: '/play/mass', view: 'play/mass', title: 'Play Mass — Solar System Clicker | Space Clicker Game', description: 'Play Mass on this site: generate mass, buy planets and build automatic income. Includes controls, a beginner guide, session limits and MIT license credits.', h1: 'Mass — Build a Solar System', primaryIntent: 'play mass solar system clicker' },
   {
     route: '/',
     view: 'home',
